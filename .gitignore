@@ -1,0 +1,26 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
+
+# Additional ignores added 2026-12-05
+.DS_Store
+.env.*
+!.env.example
+venv/
+env/
+*.log
+logs/
+dist/
+build/
+.next/
+node_modules/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite
+*.sqlite3
